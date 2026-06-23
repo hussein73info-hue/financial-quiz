@@ -1,5 +1,4 @@
-const SHEET_URL = "https://opensheet.elk.sh/1rwy91hiWvarBD6gfowFr4kWiTcv5d1NtLfRFuibDyso/questions.csv";
-
+const SHEET_URL = "https://opensheet.elk.sh/1rwy91hiWvarBD6gfowFr4kWiTcv5d1NtLfRFuibDyso/questions";
 let allQuestions = [];
 let quizQuestions = [];
 let currentIndex = 0;

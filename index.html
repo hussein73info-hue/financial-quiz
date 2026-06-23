@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>بنك أسئلة الثقافة المالية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📚 بنك أسئلة الثقافة المالية</h1>
+  <p>الصف الثاني عشر</p>
+</header>
+
+<main>
+  <section class="setup">
+    <h2>اختر الوحدة</h2>
+    <select id="unitSelect">
+      <option value="all">جميع الوحدات</option>
+      <option value="1">الوحدة 1: الدورة المحاسبية</option>
+      <option value="2">الوحدة 2: القوائم المالية</option>
+      <option value="3">الوحدة 3: التحليل المالي</option>
+      <option value="4">الوحدة 4: الأسواق المالية</option>
+      <option value="5">الوحدة 5: البنك المركزي</option>
+      <option value="6">الوحدة 6: المؤسسات المالية الدولية</option>
+      <option value="7">الوحدة 7: الاستدامة المالية</option>
+      <option value="8">الوحدة 8: الذكاء الاصطناعي التوليدي</option>
+      <option value="9">الوحدة 9: السياسات الاقتصادية</option>
+    </select>
+
+    <label>عدد الأسئلة:
+      <input type="number" id="qCount" value="10" min="1" max="60">
+    </label>
+
+    <button onclick="startQuiz()">▶ ابدأ الاختبار</button>
+  </section>
+
+  <section id="quizArea" style="display:none;"></section>
+  <section id="resultArea" style="display:none;"></section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
